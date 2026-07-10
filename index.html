@@ -312,4 +312,683 @@
                     <h4 class="text-sm font-bold text-yellow-800 border-b border-stone-100 pb-1 flex items-center gap-2">
                         ⚙️ Special Intermediate Step (विशेष प्रक्रिया)
                     </h4>
-                    <p class="text-xs sm:text
+                    <p class="text-xs sm:text-sm mt-2 text-stone-700 leading-relaxed font-semibold bg-yellow-50 p-3 rounded" id="drawerSpecialStep">
+                        Step data here...
+                    </p>
+                </div>
+
+                <!-- Marana Process -->
+                <div>
+                    <h4 class="text-sm font-bold text-ayurGreen-800 border-b border-stone-100 pb-1 flex items-center gap-2">
+                        🔥 Marana (मारण / भस्म निर्माण - Incineration)
+                    </h4>
+                    <p class="text-xs sm:text-sm mt-2 text-stone-700 leading-relaxed" id="drawerMarana">
+                        Made into paste with Arka Ksheera (Calotropis juice), processed inside Sharava Samputa, and given multiple Puta (usually Gajaputa, up to 10 to 100 times) until it meets Bhasma Pariksha like Rekhapurnata and Varitara.
+                    </p>
+                </div>
+
+                <!-- Dose, Anupana, Formulations -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="bg-stone-50 p-3 rounded-lg border border-stone-200">
+                        <span class="text-xs text-stone-500 block font-bold">⚖️ Dose (मात्रा) & Anupana</span>
+                        <p class="text-xs text-stone-800 mt-1 font-semibold" id="drawerDose">125 mg to 250 mg with Honey or Ghee.</p>
+                    </div>
+                    <div class="bg-stone-50 p-3 rounded-lg border border-stone-200">
+                        <span class="text-xs text-stone-500 block font-bold">📦 Major Formulations (मुख्य कल्प)</span>
+                        <p class="text-xs text-stone-800 mt-1 font-semibold" id="drawerFormulations">Arogyavardhini Vati, Vasantakusumakar Ras, Chandraprabha Vati.</p>
+                    </div>
+                </div>
+
+                <!-- Core Indications -->
+                <div>
+                    <span class="text-xs text-stone-500 block font-bold">🎯 Key Indications (रोगघ्नता)</span>
+                    <p class="text-xs sm:text-sm text-stone-700 mt-1" id="drawerIndications">Rasayana, Balya, Meha, Kshaya, Kasa, Shvasa, and General Debility.</p>
+                </div>
+
+                <!-- BAMS Exam Mnemonics -->
+                <div class="bg-emerald-50 border border-emerald-200 p-4 rounded-xl">
+                    <h5 class="text-xs font-bold text-emerald-800 uppercase tracking-widest flex items-center gap-1.5">
+                        💡 Exam Memorization Mnemonic (याद रखने की ट्रिक)
+                    </h5>
+                    <p class="text-xs text-emerald-950 mt-1 italic font-medium" id="drawerMnemonic">
+                        No mnemonic loaded.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Footer Action Bar -->
+            <div class="bg-stone-100 p-4 border-t border-stone-200 flex justify-between items-center">
+                <span class="text-xs text-stone-500">Practice carefully under Ayurvedic clinical standards.</span>
+                <button onclick="closeDrawer()" class="bg-ayurGreen-600 hover:bg-ayurGreen-800 text-white text-xs font-bold px-4 py-2 rounded shadow transition">
+                    Done Reading
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- GENERAL SYLLABUS ABOUT MODAL (INFO DIALOG) -->
+    <div id="infoModal" class="fixed inset-0 bg-black/60 z-50 backdrop-blur-sm hidden flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-lg w-full p-6 relative shadow-2xl border-t-8 border-ayurGold-500">
+            <button onclick="toggleInfoModal()" class="absolute top-4 right-4 text-stone-400 hover:text-stone-800 text-2xl font-bold">&times;</button>
+            <h3 class="text-xl font-bold text-ayurGreen-850 mb-2">🎓 RSBK Syllabus & Marks Overview</h3>
+            <p class="text-xs text-stone-500 mb-4">Ras Shastra and Bhaishajya Kalpana is divided into two distinct parts:</p>
+            
+            <div class="space-y-3 text-xs sm:text-sm">
+                <div class="flex justify-between border-b pb-1">
+                    <span class="font-bold">Part A: Ras Shastra (Mineralogy / Alchemy)</span>
+                    <span class="text-ayurGreen-600 font-semibold">50 Marks</span>
+                </div>
+                <p class="text-xs text-stone-600 pl-4">Focuses on Parada, Maharasa, Uparasa, Sadharanarasa, Metals (Dhatu), Sudha Varga, Sikata Varga, Yantras, and Putas.</p>
+                
+                <div class="flex justify-between border-b pb-1 pt-2">
+                    <span class="font-bold">Part B: Bhaishajya Kalpana (Ayurvedic Pharmaceutics)</span>
+                    <span class="text-ayurGreen-600 font-semibold">50 Marks</span>
+                </div>
+                <p class="text-xs text-stone-600 pl-4">Focuses on Panchavidha Kashaya Kalpana (Swarasa, Kalka, etc.), secondary formulations (Avaleha, Vati, Asava-Arishta, Sneha-Siddhi), modern pharmaceutical measures, and legal/regulatory norms.</p>
+                
+                <div class="flex justify-between border-b pb-1 pt-2">
+                    <span class="font-bold">Practical Examination</span>
+                    <span class="text-ayurGold-600 font-semibold">100 Marks</span>
+                </div>
+                <p class="text-xs text-stone-600 pl-4">Identification, spotters, preparation of formulation (Bhasma, Swarasa, Taila), journal record, and oral viva-voce.</p>
+            </div>
+
+            <div class="mt-6 text-center">
+                <button onclick="toggleInfoModal()" class="bg-ayurGreen-600 text-white font-semibold px-6 py-2 rounded text-xs hover:bg-ayurGreen-800 transition">
+                    Close Guide
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN FOOTER -->
+    <footer class="bg-stone-900 text-stone-400 text-xs py-8 border-t border-stone-800 mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
+            <p class="text-stone-300 font-semibold">AyushRSBK Portal - Engineered with academic rigor for BAMS students globally.</p>
+            <p class="max-w-2xl mx-auto text-stone-500">
+                Disclaimer: The information compiled here is strictly for academic exam preparation and educational review. Practical preparations of Rasa medicines must only be undertaken under direct expert supervision in accredited university pharmacies and standard GMP facilities. 
+                <span class="block mt-2 text-ayurGold-500 font-bold tracking-wide italic">Designed and created by Immortal predator</span>
+            </p>
+            <div class="pt-4 border-t border-stone-800 text-[11px]">
+                &copy; 2026 AyushRSBK System. Made in India. Secure, free, and optimized.
+            </div>
+        </div>
+    </footer>
+
+    <!-- INTERACTIVE APP SCRIPT -->
+    <script>
+        // CORE SYLLABUS DATA FOR BAMS 2ND PROF RSBK
+        const RSBK_TOPICS = [
+            // CATEGORY: PARADA (MERCURY)
+            {
+                id: "parada-intro",
+                category: "PARADA (पारद)",
+                title: "Parada Utpatti & Doshas",
+                subHeading: "Origin, Synonyms & Toxic Impurities of Mercury",
+                englishName: "Hydrargyrum / Mercury (Hg)",
+                synonyms: "रस, रसराज, सूत, मिश्रक, चंचल",
+                shloka: "रसनात् सर्वधातूनां रस इत्यभिधीयते।\nमम देहरसो यस्माद्रसस्तेनायमुच्यते॥",
+                shodhana: "Parada possesses Natural (Nisargika), Metallic (Yaugika), and Accidental (Aupadhika) doshas. Before use, it must undergo Samanya Shodhana: grinding with equal quantity of Sudha Churna (Lime) for 3 days, followed by continuous grinding with Lashuna (Garlic paste) and Saindhava Lavana for another 3 days until it turns black, then washing thoroughly with warm water.",
+                specialStep: "Note: In BAMS Exams, the 3 categories of Doshas (Nisargika, Yaugika, Aupadhika) are highly asked. Parada Shodhana with garlic turns the mixture jet black.",
+                marana: "Mercury cannot be incinerated directly. It is bound (Bandhana) using Sulphur into Kajjali, then converted to Rasa Bhasma or utilized in complex preparations like Kupipakva Rasayana (Rasasindura).",
+                dose: "1/8 to 1 ratti (15.5 mg to 125 mg)",
+                formulations: "Kajjali, Rasasindura, Makaradhwaja, Anandbhairav Ras.",
+                indications: "Rejuvenator (Rasayana), antimicrobial, potent catalyst increasing therapeutic action of paired herbs.",
+                mnemonic: "Mnemonic: 'NYA' (Nisargika, Yaugika, Aupadhika) are the three natural enemies (Doshas) of Parada. Lashuna/Saindhava wash clears them."
+            },
+            {
+                id: "parada-samskara",
+                category: "PARADA (पारद)",
+                title: "Ashta Samskaras",
+                subHeading: "The 8 major purificatory and potentiating stages of Mercury",
+                englishName: "8 Stages of Mercury Potentiation",
+                synonyms: "पारद अष्टसंस्कार",
+                shloka: "स्वेदनमर्दनमूर्च्छनउत्थापनपातनरोधनियामनानि।\nदीपनं चेति पारदे संस्काराः अष्टौ प्रकीर्तिताः॥",
+                shodhana: "The 8 procedures are: 1. Svedana (Steaming), 2. Mardana (Triturating), 3. Murchana (Swooning/mixing with herbs), 4. Utthapana (Reviving), 5. Patana (Distillation - Adhah, Urdhva, Tiryak), 6. Rodhana (Awakening), 7. Niyamana (Regulating/Removing residue poisons), and 8. Dipana (Appetizing/making ready to absorb metals).",
+                specialStep: "For Exam Success: Remember only these first 8 are recommended for internal medicinal use. The other remaining 10 (total 18) are for metal transformations (Loha Vada).",
+                marana: "Requires strict heating and specialized distillation equipment (Patana Yantras).",
+                dose: "Depends on the final compound produced post-Samskara.",
+                formulations: "Ashtasamskarita Parada is used in premium Rasayanas.",
+                indications: "Eliminates highly toxic heavy metal residue, improves target delivery to deep Dhatus.",
+                mnemonic: "Mnemonic: 'SM MUP RND' -> Svedana, Mardana, Murchana, Utthapana, Patana, Rodhana, Niyamana, Dipana!"
+            },
+
+            // CATEGORY: MAHARASA (PRIMARY MINERALS)
+            {
+                id: "maharasa-abhraka",
+                category: "MAHARASA (महारस)",
+                title: "Abhraka (अबरख)",
+                subHeading: "Mica - Classically ranked top in Maharasa",
+                englishName: "Biotite / Mica",
+                synonyms: "व्योम, गगन, गिरिजा, बहुपत्र, वज्र",
+                shloka: "गौरीतेजः परं ख्यातं तदभ्रं चारु कल्पितम्।\nषड्विधं च भवेदेतत् श्वेतपीतारुणप्रभम्॥",
+                shodhana: "Heated red-hot and quenched into Kanji, Triphala Kwatha, or Cow's urine 7 times. This process is called Samanya Shodhana.",
+                specialStep: "Dhanyabhraka Nirmana (Crucial Intermediate Step): Shodhita Abhraka is packed in a jute bag with paddy (Dhanya), kept submerged in water, and kneaded. The fine powder that filters out of the bag into the water is Dhanyabhraka. This is strictly required before Marana.",
+                marana: "Dhanyabhraka is triturated with Arka Ksheera (latex of Calotropis) and processed in Gajaputa (10 to 100 times) until it passes the Bhasma Parikshas (Rekhapurnata, Varitara).",
+                dose: "1 to 2 ratti (125 mg - 250 mg) with Honey, Ghee, or Ginger juice.",
+                formulations: "Arogyavardhini Vati, Vasantakusumakar Ras, Abhrak Bhasma.",
+                indications: "Kshaya (Tuberculosis), Kasa, Shvasa, Prameha, General immunity booster.",
+                mnemonic: "Mnemonic: Arka Ksheera + Gaja Puta = Red-Brick Abhraka Bhasma. Always do Dhanya-bhraka first!"
+            },
+            {
+                id: "maharasa-shilajatu",
+                category: "MAHARASA (महारस)",
+                title: "Shilajatu (शिलाजतु)",
+                subHeading: "Exudate from mountain rocks under intense summer sun",
+                englishName: "Asphaltum / Mineral Pitch",
+                synonyms: "अद्रिज, गिरिजा, शैलेय, शिलाजीत",
+                shloka: "वर्षे वर्षे हेमन्त ग्रीष्म सूर्यतप्त गिरिमलोद्भवः।\nशिलाजतु इति विख्यातं सर्वव्याधिविनाशनम्॥",
+                shodhana: "Shilajatu is dissolved in hot water or Triphala decoction. The impurities settle down. The clean supernatant liquid is decanted and dried in the sun. This is called 'Surya-Tapi' Shilajatu Shodhana.",
+                specialStep: "Note: Testing genuine Shilajatu: When placed on burning charcoal, it swells like a linga-shape and doesn't produce smoke.",
+                marana: "Marana is generally not performed for Shilajatu. It is used as a purified extract.",
+                dose: "250 mg to 1 gram daily with warm milk.",
+                formulations: "Chandraprabha Vati, Shilajatvadi Vati, Shiva Gutika.",
+                indications: "Prameha (Diabetes mellitus), Mutrakrichra (Urinary tract disorders), Rasayana (Aging control).",
+                mnemonic: "Mnemonic: 'Shilajatu' is the conqueror of all diseases. Real Shilajatu swells on fire and leaves no ash!"
+            },
+            {
+                id: "maharasa-makshika",
+                category: "MAHARASA (महारस)",
+                title: "Swarna Makshika (स्वर्णमाक्षिक)",
+                subHeading: "Chalcopyrite - Gold-colored iron-copper mineral",
+                englishName: "Copper Pyrite / Chalcopyrite ($CuFeS_2$)",
+                synonyms: "माक्षिक, धातुमाक्षिक, हेमाद्रि",
+                shloka: "माक्षिकं द्विविधं प्रोक्तं सुवर्णं रजतं तथा।\nतत्राद्यं कान्तिदं श्रेष्ठं रसवीर्यवर्धनम्॥",
+                shodhana: "Boiled in lemon juice (Matulunga Swarasa or Nimbu Swarasa) using Dola Yantra for 3 days or roasted repeatedly with Eranda taila (Castor oil).",
+                specialStep: "Do not overheat directly without media; the sulphur content can burn violently.",
+                marana: "Triturated with lemon juice and sulfur, then given Varaha Puta heating 7 times.",
+                dose: "65 mg to 125 mg.",
+                formulations: "Jayamangala Rasa, Chandraprabha Vati, Swarnamakshika Bhasma.",
+                indications: "Pandu (Anemia), Jvara (Fever), Netraroga (Eye problems), Prameha.",
+                mnemonic: "Mnemonic: Swarna Makshika is Copper Pyrite. Nimbu juice in Dola Yantra purifies it perfectly."
+            },
+
+            // CATEGORY: UPARASA (SECONDARY MINERALS)
+            {
+                id: "uparasa-gandhaka",
+                category: "UPARASA (उपरस)",
+                title: "Gandhaka (गंधक)",
+                subHeading: "Sulphur - Crucial partner in Kajjali and Rasa Yoga formulations",
+                englishName: "Sulphur (S)",
+                synonyms: "सुलभ, गन्धपाषाण, बलिवास, क्रूर",
+                shloka: "गन्धकः त्रिप्रकारः स्याच्छ्वेतपीतारुणप्रभः।\nपीतस्तु मध्यमः श्रेष्ठो रसकर्मणि शस्यते॥",
+                shodhana: "Melted in an iron pan with equal quantity of Ghee (घृत) and filtered through a fine cotton cloth into a vessel filled with Cow's Milk (दुग्ध). This removes external physical impurities and toxic arsenic compounds. Repeat 3 times.",
+                specialStep: "This process is called 'Dhalana' (Melting and pouring). Clean milk absorbs the heat and chemical toxins from molten sulphur.",
+                marana: "Gandhaka does not undergo Marana as it burns completely on high fire. It is utilized in bound compound states like Kajjali.",
+                dose: "125 mg to 500 mg with Ghee or Milk.",
+                formulations: "Gandhak Rasayana, Kajjali, Mahagandhak Yoga.",
+                indications: "Kushtha (Severe skin diseases), Kandu (Itching), Worms (Krimi), acts as a natural blood purifier.",
+                mnemonic: "Mnemonic: Gandhaka Shodhana = Ghee melting + Milk filter. Repeat to get pure yellow crystal flakes!"
+            },
+            {
+                id: "uparasa-haratala",
+                category: "UPARASA (उपरस)",
+                title: "Haratala (हरताल)",
+                subHeading: "Orpiment - Highly toxic arsenic mineral requiring rigorous Shodhana",
+                englishName: "Arsenic Trisulphide ($As_2S_3$)",
+                synonyms: "ताल, पत्रताल, कनक",
+                shloka: "तालकं द्विविधं प्रोक्तं पत्रपिण्डाख्यभेदतः।\nपत्रकं स्वर्णवर्णं स्याद् भारयुक्तं तदुत्तमम्॥",
+                shodhana: "Boiled in Kushmanda Swarasa (Ash gourd juice) or Lime water (Churna Udaka) in a Dola Yantra for 9 hours (3 Praharas).",
+                specialStep: "Do not use Haratala raw; it is highly neurotoxic and cause severe tremors if unpurified.",
+                marana: "Mixed with Kanchanara bark decoction, formed into pellets, heated in a specialized Puta.",
+                dose: "30 mg to 60 mg.",
+                formulations: "Samirapannaga Rasa, Talkeshwar Rasa.",
+                indications: "Severe dermatological issues, chronic asthma, skin infections.",
+                mnemonic: "Mnemonic: Kushmanda / Ash Gourd is the antidote to Haratala's arsenic fire!"
+            },
+
+            // CATEGORY: SADHARANA RASA (COMMON MINERALS)
+            {
+                id: "sadharana-hingula",
+                category: "SADHARANA RASA (साधारण रस)",
+                title: "Hingula (हिंगुल)",
+                subHeading: "Cinnabar - The primary source ore of pure Mercury",
+                englishName: "Cinnabar / Mercuric Sulphide (HgS)",
+                synonyms: "चित्रकृत्, दरद, रक्तैला, रसगर्भ",
+                shloka: "हिंगुलः त्रिप्रकारः स्याच्चर्मारः शुकतुण्डकः।\nहंसपादश्च तत्राद्यो मध्यमः श्रेष्ठ उत्तमः॥",
+                shodhana: "Triturated (Bhavana process) 7 times with Ardrak Swarasa (Ginger juice) or Nimbu Swarasa (Lemon juice) until dry.",
+                specialStep: "Extraction of Parada (Hingulottha Parada): Hingula mixed with lemon juice can be heated in an Urdhvapata Yantra to extract purest mercury, which doesn't require further Samskaras.",
+                marana: "Usually not burnt to bhasma directly, used in compound form.",
+                dose: "60 mg to 125 mg.",
+                formulations: "Hinguleshwar Ras, Anandabhairav Ras.",
+                indications: "Amavata (Rheumatoid arthritis), high acute fevers, digestive disorders.",
+                mnemonic: "Mnemonic: Bhavana with Ginger/Lemon juice makes Hingula bright red and biologically active."
+            },
+
+            // CATEGORY: PUNCHVIDHA KASHAYA (BASIC PHARMACEUTICS)
+            {
+                id: "bk-panchakashaya",
+                category: "BHAISHAJYA KALPANA (भैषज्य कल्पना)",
+                title: "Panchavidha Kashaya Kalpana",
+                subHeading: "The 5 primary drug extraction methodologies of Ayurveda",
+                englishName: "Five Basic Formulations",
+                synonyms: "पंचविध कषाय कल्पना",
+                shloka: "स्वरसश्चैव कल्कश्च क्वाथश्च शीतफाण्टकौ।\nभैषज्यकल्पना एताः पञ्चार्द्रात् पूर्वपूर्विकाः॥",
+                shodhana: "These are primary processing steps: \n1. Swarasa (Fresh Juice), 2. Kalka (Fine Herbal Paste), 3. Kwatha (Decoction - boiled 1:16 reduced to 1/4th), 4. Hima (Cold infusion - 1:6 kept overnight), 5. Phanta (Hot infusion - 1:4 dry herb with hot water).",
+                specialStep: "Note on Potency: Swarasa is most potent (गुरु) while Phanta is lightest (लघु). Potency decreases from Swarasa to Phanta.",
+                marana: "Not applicable. These are pure botanical liquid preparations.",
+                dose: "Swarasa: 10ml, Kalka: 5g, Kwatha: 40ml, Hima: 40ml, Phanta: 40ml.",
+                formulations: "Triphala Kwatha, Nimbu Swarasa, Phanta preparations.",
+                indications: "Basic therapeutic administration for balance of Vata, Pitta, Kapha.",
+                mnemonic: "Mnemonic: 'SKK-SF' -> Swarasa, Kalka, Kwatha, Sheeta (Hima), Phanta."
+            },
+
+            // CATEGORY: SECONDARY PHARMACEUTICS
+            {
+                id: "bk-asavaarishta",
+                category: "BHAISHAJYA KALPANA (भैषज्य कल्पना)",
+                title: "Asava and Arishta Kalpana",
+                subHeading: "Biomedical self-generated alcohol ferments with high shelf-life",
+                englishName: "Fermented Liquids",
+                synonyms: "आसव एवं अरिष्ट",
+                shloka: "यदपक्वेषधमम्बुसिद्धं मद्यं स आसवः।\nसिद्धौषधस्य क्वाथेन सिद्धं मद्यं त्वरिष्टकम्॥",
+                shodhana: "Difference is fundamental:\n- **Arishta:** Herbal decoction (Kwatha) is boiled, then sweetening agents (Jaggery/Honey) and Sandhana Dravyas (Dhataki flowers, Yeast) are added.\n- **Asava:** Cold infusion/juices (unboiled liquid) are used directly with sweetening and fermenting agents.",
+                specialStep: "Stored in sealed wooden barrels or earthen jars for 1 month in a dark room (Sandhana Garbha) to allow complete fermentation.",
+                marana: "Not applicable.",
+                dose: "15 ml to 30 ml with equal volume of water.",
+                formulations: "Abhayarishta, Arjunarishta, Kumari Asava, Arvindasava.",
+                indications: "Excellent for quick absorption, digestive stimulant, highly stable shelf life (practically permanent).",
+                mnemonic: "Mnemonic: 'A'rishta uses boiled 'A'ushadha Kwatha; 'A'sava uses raw juices."
+            },
+            {
+                id: "bk-sneha",
+                category: "BHAISHAJYA KALPANA (भैषज्य कल्पना)",
+                title: "Sneha Kalpana (Ghrata & Taila)",
+                subHeading: "Medicated lipid extracts for systemic lipid solubility",
+                englishName: "Medicated Oils & Ghee",
+                synonyms: "घृत एवं तैल कल्पना",
+                shloka: "तैलघृतवसा मज्जा स्नेहकल्पना मता।\nभैषज्यस्य परं साधनं धातुप्रवेशकृत्॥",
+                shodhana: "Prepared using the classical ratio:\n1 Part Kalka (paste) + 4 Parts Sneha (oil/ghee) + 16 Parts Liquid media (water/decoction). Cooked over mild heat (Mridu Agni) until water evaporates.",
+                specialStep: "Three Siddhi Lakshanas (tests for successful cooking):\n1. Phenodgama (froth appears) in Taila, Phenashanti (froth subsides) in Ghrata.\n2. Paste (Kalka) rolled between fingers can form a wick without snapping (Vartivat).\n3. No crackling sound when dropped on fire.",
+                marana: "Not applicable.",
+                dose: "6g to 12g.",
+                formulations: "Mahatriphala Ghrita, Jatyadi Taila, Pinda Taila.",
+                indications: "Deep tissue penetration, central nervous system disorders, wound healing.",
+                mnemonic: "Mnemonic: Ratio is 1 : 4 : 16 (Kalka : Sneha : Drava Dravya). Taila boils with froth; Ghrita quietens."
+            }
+        ];
+
+        // FLASHCARDS DATABASE
+        const FLASHCARDS = [
+            { category: "MAHARASA", question: "What is the English name and formula of Swarna Makshika?", answer: "Copper Pyrite (Chalcopyrite) - formula is $CuFeS_2$." },
+            { category: "PARADA", question: "List the Nisargika (Natural) Doshas of Mercury.", answer: "Vahni (Lead/Impurities), Mala (Dirt), and Visha (Poisons/Toxins)." },
+            { category: "BHAISHAJYA", question: "What are the three stages of Sneha Paka?", answer: "Mridu Paka (Soft), Madhyama Paka (Medium - used for oral administration), and Khara Paka (Hard - used for external massage)." },
+            { category: "UPARASA", question: "Which unique liquid is used in Haratala Shodhana?", answer: "Kushmanda Swarasa (Ash Gourd juice) or Lime water (Churna Udaka) in a Dola Yantra." },
+            { category: "YANTRA", question: "Which apparatus is used for upward distillation of Mercury?", answer: "Urdhvapata Yantra (specifically styled pots bound together)." }
+        ];
+
+        // QUIZ DATABASE
+        const QUIZ = [
+            {
+                question: "Which test confirms that Abhraka Bhasma has reached perfect incineration?",
+                options: [
+                    "It floats on water (Varitara)",
+                    "It turns green in color",
+                    "It emits a metallic sound",
+                    "It completely dissolves in lemon juice"
+                ],
+                correct: 0,
+                feedback: "Excellent! 'Varitara' and 'Rekhapurnata' are classical Bhasma Parikshas representing nano-particle sizes."
+            },
+            {
+                question: "What is the classical ratio of Kalka : Sneha : Liquid in Sneha Kalpana preparation?",
+                options: [
+                    "1 : 2 : 8",
+                    "1 : 4 : 16",
+                    "2 : 4 : 8",
+                    "1 : 8 : 32"
+                ],
+                correct: 1,
+                feedback: "Correct! 1 part Kalka, 4 parts Sneha, and 16 parts liquid media is the standard gold ratio."
+            },
+            {
+                question: "Dhanyabhraka Nirmana is an essential pre-requisite before performing which step?",
+                options: [
+                    "Abhraka Shodhana",
+                    "Abhraka Marana (Incineration)",
+                    "Making Kajjali directly",
+                    "Parada Ashta Samskara"
+                ],
+                correct: 1,
+                feedback: "Yes! Dhanyabhraka converts crude mica plates into tiny digestible particles prior to firing (Marana)."
+            },
+            {
+                question: "What is the primary indicator of successful Taila Paka (medicated oil) cooking?",
+                options: [
+                    "Froth completely disappears",
+                    "Froth appears (Phenodgama)",
+                    "Color turns jet black",
+                    "A pungent chemical smell arises"
+                ],
+                correct: 1,
+                feedback: "Perfect! Frothing (Phenodgama) happens in Taila, whereas in Ghrita, the froth subsides (Phenashanti)."
+            },
+            {
+                question: "Which mineral corresponds to Orpiment ($As_2S_3$)?",
+                options: [
+                    "Gandhaka",
+                    "Hingula",
+                    "Haratala",
+                    "Vaikranta"
+                ],
+                correct: 2,
+                feedback: "Correct! Haratala is Orpiment ($As_2S_3$), a key arsenic sulfide classified under Uparasa."
+            }
+        ];
+
+        // STATE VARIABLES
+        let currentFlashcardIndex = 0;
+        let currentQuizIndex = 0;
+        let score = 0;
+        let currentSelectedCategory = "ALL";
+
+        // APP INITIALISATION
+        window.onload = function() {
+            renderCategoryFilters();
+            renderTopics();
+            loadFlashcard(0);
+            loadQuizQuestion(0);
+            loadSavedProgress();
+        };
+
+        // RENDER CATEGORY FILTERS (SIDEBAR & HEADER CONCEPTS)
+        function renderCategoryFilters() {
+            const container = document.getElementById("categoryButtonsContainer");
+            const categories = ["ALL", ...new Set(RSBK_TOPICS.map(item => item.category))];
+            
+            document.getElementById("categoryCount").innerText = `${RSBK_TOPICS.length} Key Topics`;
+
+            container.innerHTML = categories.map(cat => {
+                const isActive = cat === currentSelectedCategory;
+                const activeClasses = "bg-ayurGreen-100 text-ayurGreen-800 font-bold border-l-4 border-ayurGold-500";
+                const inactiveClasses = "text-stone-600 hover:bg-stone-50 hover:text-stone-900 border-l-4 border-transparent";
+                
+                return `
+                    <button onclick="filterByCategory('${cat}')" class="w-full text-left px-3 py-2 text-xs rounded transition-all flex justify-between items-center ${isActive ? activeClasses : inactiveClasses}">
+                        <span>${cat}</span>
+                        <span class="text-[10px] bg-stone-200 text-stone-700 px-1.5 py-0.5 rounded-full font-semibold">
+                            ${cat === "ALL" ? RSBK_TOPICS.length : RSBK_TOPICS.filter(t => t.category === cat).length}
+                        </span>
+                    </button>
+                `;
+            }).join('');
+        }
+
+        // FILTER EVENT
+        function filterByCategory(cat) {
+            currentSelectedCategory = cat;
+            renderCategoryFilters();
+            renderTopics();
+        }
+
+        // RENDER TOPIC LINKS AND CLASSIFIED CARDS
+        function renderTopics(filteredData = null) {
+            const container = document.getElementById("topicsContainer");
+            const dataToRender = filteredData || (currentSelectedCategory === "ALL" ? RSBK_TOPICS : RSBK_TOPICS.filter(t => t.category === currentSelectedCategory));
+
+            if (dataToRender.length === 0) {
+                container.innerHTML = `
+                    <div class="text-center py-12 bg-white rounded-xl border border-stone-200">
+                        <span class="text-4xl">🔍</span>
+                        <p class="text-sm text-stone-500 mt-2">No matching topics found. Try searching synonyms or clear filter!</p>
+                    </div>
+                `;
+                return;
+            }
+
+            // Group by category to create a beautifully classified link index
+            const grouped = {};
+            dataToRender.forEach(item => {
+                if (!grouped[item.category]) grouped[item.category] = [];
+                grouped[item.category].push(item);
+            });
+
+            let html = "";
+            for (const [category, items] of Object.entries(grouped)) {
+                html += `
+                    <div class="bg-white rounded-2xl shadow-sm border border-stone-200 overflow-hidden">
+                        <div class="bg-gradient-to-r from-ayurGreen-900 to-ayurGreen-850 text-white px-5 py-3 flex justify-between items-center">
+                            <h3 class="text-sm font-bold tracking-wider ayur-title">${category} Section</h3>
+                            <span class="text-xs bg-ayurGold-500 text-stone-950 font-bold px-2 py-0.5 rounded">BAMS 2nd Prof Standard</span>
+                        </div>
+                        <div class="p-4 grid grid-cols-1 md:grid-cols-2 gap-4">
+                            ${items.map(topic => `
+                                <div onclick="openTopicDetail('${topic.id}')" class="group bg-stone-50 hover:bg-ayurGold-50/50 p-4 rounded-xl border border-stone-200 hover:border-ayurGold-500 transition-all cursor-pointer flex flex-col justify-between shadow-sm">
+                                    <div>
+                                        <div class="flex justify-between items-start">
+                                            <span class="text-xs text-stone-400 font-semibold uppercase tracking-wide">${topic.englishName}</span>
+                                            <span class="text-[10px] bg-ayurGreen-100 text-ayurGreen-800 font-bold px-2 py-0.5 rounded">Read Now ➔</span>
+                                        </div>
+                                        <h4 class="text-base font-bold text-stone-900 group-hover:text-ayurGreen-800 mt-1 flex items-center gap-1.5">
+                                            ${topic.title}
+                                        </h4>
+                                        <p class="text-xs text-stone-500 mt-1 line-clamp-2 italic">${topic.subHeading}</p>
+                                    </div>
+                                    <div class="mt-3 pt-3 border-t border-stone-200/60 flex items-center justify-between text-[11px] text-stone-600">
+                                        <span class="truncate"><strong>Formula/Synonym:</strong> ${topic.synonyms}</span>
+                                    </div>
+                                </div>
+                            `).join('')}
+                        </div>
+                    </div>
+                `;
+            }
+
+            container.innerHTML = html;
+        }
+
+        // DYNAMIC ROBUST SEARCH
+        function searchTopics() {
+            const query = document.getElementById("searchInput").value.toLowerCase().trim();
+            const searchSummary = document.getElementById("searchSummary");
+            const searchMatchCount = document.getElementById("searchMatchCount");
+
+            if (query === "") {
+                searchSummary.classList.add("hidden");
+                renderTopics();
+                return;
+            }
+
+            const filtered = RSBK_TOPICS.filter(item => {
+                return (
+                    item.title.toLowerCase().includes(query) ||
+                    item.category.toLowerCase().includes(query) ||
+                    item.subHeading.toLowerCase().includes(query) ||
+                    item.englishName.toLowerCase().includes(query) ||
+                    item.synonyms.toLowerCase().includes(query) ||
+                    item.shloka.toLowerCase().includes(query) ||
+                    item.shodhana.toLowerCase().includes(query) ||
+                    item.marana.toLowerCase().includes(query)
+                );
+            });
+
+            searchMatchCount.innerText = filtered.length;
+            searchSummary.classList.remove("hidden");
+            renderTopics(filtered);
+        }
+
+        // CLEAR SEARCH BAR
+        function clearSearch() {
+            document.getElementById("searchInput").value = "";
+            document.getElementById("searchSummary").classList.add("hidden");
+            renderTopics();
+        }
+
+        // DRAWER CONTROLS
+        function openTopicDetail(id) {
+            const topic = RSBK_TOPICS.find(t => t.id === id);
+            if (!topic) return;
+
+            // Fill drawer contents
+            document.getElementById("drawerCategory").innerText = topic.category;
+            document.getElementById("drawerTitle").innerText = topic.title;
+            document.getElementById("drawerEngName").innerHTML = topic.englishName;
+            document.getElementById("drawerSynonyms").innerText = topic.synonyms;
+            
+            // Format Shloka nicely with linebreaks
+            document.getElementById("drawerShloka").innerHTML = topic.shloka.replace(/\n/g, "<br>");
+            
+            document.getElementById("drawerShodhana").innerText = topic.shodhana;
+
+            // Optional Special Step Rendering (E.g. Dhanyabhraka)
+            const specialStepBox = document.getElementById("drawerSpecialStepBox");
+            if (topic.specialStep) {
+                document.getElementById("drawerSpecialStep").innerText = topic.specialStep;
+                specialStepBox.classList.remove("hidden");
+            } else {
+                specialStepBox.classList.add("hidden");
+            }
+
+            document.getElementById("drawerMarana").innerText = topic.marana;
+            document.getElementById("drawerDose").innerText = topic.dose;
+            document.getElementById("drawerFormulations").innerText = topic.formulations;
+            document.getElementById("drawerIndications").innerText = topic.indications;
+            document.getElementById("drawerMnemonic").innerText = topic.mnemonic;
+
+            // Display Drawer
+            const drawer = document.getElementById("detailDrawer");
+            drawer.classList.remove("hidden");
+            document.body.style.overflow = "hidden"; // Disable parent scroll
+        }
+
+        function closeDrawer() {
+            document.getElementById("detailDrawer").classList.add("hidden");
+            document.body.style.overflow = "auto"; // Re-enable parent scroll
+        }
+
+        // INFO DIALOG VIEW
+        function toggleInfoModal() {
+            const modal = document.getElementById("infoModal");
+            modal.classList.toggle("hidden");
+        }
+
+        // QUICK REVISION BOARD TAB SWITCH
+        function switchQuickView(mode) {
+            const btnF = document.getElementById("btnFlashcard");
+            const btnQ = document.getElementById("btnQuiz");
+            const panelF = document.getElementById("flashcardPanel");
+            const panelQ = document.getElementById("quizPanel");
+
+            if (mode === 'flashcards') {
+                btnF.className = "bg-ayurGreen-600 hover:bg-ayurGreen-800 text-white text-xs font-semibold px-3 py-1.5 rounded transition";
+                btnQ.className = "bg-stone-200 hover:bg-stone-300 text-stone-800 text-xs font-semibold px-3 py-1.5 rounded transition";
+                panelF.classList.remove("hidden");
+                panelQ.classList.add("hidden");
+            } else {
+                btnQ.className = "bg-ayurGreen-600 hover:bg-ayurGreen-800 text-white text-xs font-semibold px-3 py-1.5 rounded transition";
+                btnF.className = "bg-stone-200 hover:bg-stone-300 text-stone-800 text-xs font-semibold px-3 py-1.5 rounded transition";
+                panelQ.classList.remove("hidden");
+                panelF.classList.add("hidden");
+            }
+        }
+
+        // FLASHCARD FUNCTIONALITY
+        function loadFlashcard(index) {
+            const card = FLASHCARDS[index];
+            document.getElementById("cardTopicCategory").innerText = card.category;
+            document.getElementById("cardQuestion").innerText = card.question;
+            document.getElementById("cardAnswer").innerText = card.answer;
+            document.getElementById("currentCardIndex").innerText = index + 1;
+            document.getElementById("totalCardsCount").innerText = FLASHCARDS.length;
+            document.getElementById("cardAnswerBox").classList.add("hidden");
+        }
+
+        function toggleCardAnswer() {
+            const box = document.getElementById("cardAnswerBox");
+            box.classList.toggle("hidden");
+        }
+
+        function nextFlashcard() {
+            currentFlashcardIndex = (currentFlashcardIndex + 1) % FLASHCARDS.length;
+            loadFlashcard(currentFlashcardIndex);
+        }
+
+        // PREV FLASHCARD
+        function prevFlashcard() {
+            currentFlashcardIndex = (currentFlashcardIndex - 1 + FLASHCARDS.length) % FLASHCARDS.length;
+            loadFlashcard(currentFlashcardIndex);
+        }
+
+        // QUIZ SYSTEM
+        function loadQuizQuestion(index) {
+            const q = QUIZ[index];
+            document.getElementById("quizQuestion").innerText = q.question;
+            
+            const optionsBox = document.getElementById("quizOptions");
+            optionsBox.innerHTML = q.options.map((opt, oIdx) => `
+                <button onclick="selectQuizAnswer(${oIdx})" class="w-full text-left p-3 rounded-lg border border-stone-200 bg-white hover:bg-stone-100 text-xs transition duration-150">
+                    <strong>${String.fromCharCode(65 + oIdx)}.</strong> ${opt}
+                </button>
+            `).join('');
+
+            document.getElementById("quizFeedback").classList.add("hidden");
+            document.getElementById("quizNextBtn").innerText = index === QUIZ.length - 1 ? "Finish Quiz" : "Next Question";
+        }
+
+        function selectQuizAnswer(selectedOptionIndex) {
+            const q = QUIZ[currentQuizIndex];
+            const feedback = document.getElementById("quizFeedback");
+            
+            feedback.classList.remove("hidden");
+            if (selectedOptionIndex === q.correct) {
+                feedback.className = "mt-4 p-3 rounded text-xs font-semibold bg-emerald-50 text-emerald-800 border-l-4 border-emerald-500";
+                feedback.innerHTML = `🟢 Correct! ${q.feedback}`;
+                score++;
+                document.getElementById("quizScore").innerText = score;
+            } else {
+                feedback.className = "mt-4 p-3 rounded text-xs font-semibold bg-red-50 text-red-800 border-l-4 border-red-500";
+                feedback.innerHTML = `🔴 Inconsistent. Correct Answer was option: ${String.fromCharCode(65 + q.correct)}. Try again next time!`;
+            }
+        }
+
+        function nextQuizQuestion() {
+            if (currentQuizIndex < QUIZ.length - 1) {
+                currentQuizIndex++;
+                loadQuizQuestion(currentQuizIndex);
+            } else {
+                // Quiz completed
+                const feedback = document.getElementById("quizFeedback");
+                feedback.className = "mt-4 p-4 rounded text-xs font-bold bg-ayurGreen-100 text-ayurGreen-900 border border-ayurGreen-300 text-center";
+                feedback.innerHTML = `🎉 Quiz Completed! Final Score: ${score}/${QUIZ.length}. Refresh to re-test your Ras Shastra skills.`;
+                feedback.classList.remove("hidden");
+            }
+        }
+
+        function resetQuiz() {
+            score = 0;
+            currentQuizIndex = 0;
+            document.getElementById("quizScore").innerText = score;
+            loadQuizQuestion(0);
+        }
+
+        // PERSISTENT PROGRESS SYLLABUS PLANNER
+        function saveProgress(id, checked) {
+            localStorage.setItem(`bams-rsbk-progress-${id}`, checked);
+            calculateProgress();
+        }
+
+        function loadSavedProgress() {
+            const ids = ['p1', 'p2', 'p3', 'p4', 'p5'];
+            ids.forEach(id => {
+                const checked = localStorage.getItem(`bams-rsbk-progress-${id}`) === 'true';
+                const el = document.getElementById(`chk-${id}`);
+                if (el) el.checked = checked;
+            });
+            calculateProgress();
+        }
+
+        function calculateProgress() {
+            const ids = ['p1', 'p2', 'p3', 'p4', 'p5'];
+            let count = 0;
+            ids.forEach(id => {
+                if (localStorage.getItem(`bams-rsbk-progress-${id}`) === 'true') {
+                    count++;
+                }
+            });
+            document.getElementById("progressStats").innerText = `${count}/${ids.length}`;
+        }
+    </script>
+</body>
+</html>
+
+```
