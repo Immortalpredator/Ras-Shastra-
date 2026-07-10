@@ -1,0 +1,315 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AyushRSBK - Ultimate Ras Shastra & Bhaishajya Kalpana Digital Guide</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Tailwind Config for Theme customisation -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ayurGreen: {
+                            50: '#f2f8f5',
+                            100: '#e1efe8',
+                            600: '#1e7f53',
+                            800: '#145338',
+                            950: '#092d1e',
+                        },
+                        ayurGold: {
+                            50: '#fbf9f1',
+                            100: '#f4ebd2',
+                            500: '#cb9a23',
+                            600: '#b2811a',
+                            800: '#75510b',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts (Cinzel for header, Inter for text, Rozha One for devanagari headings) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Cinzel:wght@600;700&family=Rozha+One&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .ayur-title {
+            font-family: 'Cinzel', serif;
+        }
+        .hindi-font {
+            font-family: 'Inter', sans-serif; /* fallback or customized */
+        }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-800 min-h-screen flex flex-col">
+
+    <!-- TOP HEADER -->
+    <header class="bg-ayurGreen-950 text-white border-b-4 border-ayurGold-500 sticky top-0 z-40 shadow-md">
+        <div class="max-w-7xl mx-auto px-4 py-3 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="flex items-center space-x-3">
+                <div class="bg-ayurGold-500 p-2 rounded-lg text-ayurGreen-950 font-bold text-xl shadow-inner">
+                    ॐ
+                </div>
+                <div>
+                    <h1 class="text-xl sm:text-2xl font-bold tracking-wide ayur-title text-ayurGold-100">AyushRSBK</h1>
+                    <p class="text-xs text-stone-300">BAMS 2nd Professional Digital Learning Hub (Hindi-English System)</p>
+                </div>
+            </div>
+            <!-- Search & Navigation -->
+            <div class="w-full sm:w-auto flex items-center gap-2">
+                <div class="relative w-full sm:w-64">
+                    <span class="absolute inset-y-0 left-0 flex items-center pl-3 pointer-events-none text-stone-400 text-sm">🔍</span>
+                    <input type="text" id="searchInput" oninput="searchTopics()" placeholder="Search Shodhana, Bhasma, Kupipakva..." class="w-full pl-9 pr-3 py-1.5 bg-stone-900 border border-stone-700 rounded-md text-sm text-stone-100 placeholder-stone-400 focus:outline-none focus:ring-2 focus:ring-ayurGold-500">
+                </div>
+                <button onclick="toggleInfoModal()" class="bg-ayurGold-600 hover:bg-ayurGold-500 text-white text-xs font-semibold px-3 py-2 rounded transition-colors shadow">
+                    About RSBK
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- MOTIVATIONAL BAMS QUID BANNER -->
+    <section class="bg-gradient-to-r from-ayurGreen-800 to-ayurGreen-950 text-white py-6 px-4 text-center border-b border-ayurGold-100">
+        <div class="max-w-4xl mx-auto">
+            <span class="bg-ayurGold-600 text-stone-950 text-xs font-extrabold uppercase px-2.5 py-1 rounded-full tracking-wider">Exam Special Notes</span>
+            <h2 class="text-2xl sm:text-3xl font-bold mt-2 text-ayurGold-100">रसशास्त्र एवं भैषज्य कल्पना Portal</h2>
+            <p class="text-sm sm:text-base mt-2 text-stone-200 max-w-2xl mx-auto italic">
+                "रसविद्या दृढायुष्यं करोति नियतं नृणाम्।" Easily understand classification, standard purification procedures, therapeutic formulations, and high-yielding exam topics.
+            </p>
+        </div>
+    </section>
+
+    <!-- MAIN PLATFORM INTERACTION GRID -->
+    <main class="flex-grow max-w-7xl mx-auto w-full px-4 py-6 sm:px-6 lg:px-8 flex flex-col lg:flex-row gap-6">
+        
+        <!-- LEFT CONTROL PANEL (SYLLABUS SECTIONS & STUDY TOOLS) -->
+        <aside class="w-full lg:w-1/4 flex flex-col gap-6">
+            
+            <!-- Category Selector / Navigation Links -->
+            <div class="bg-white rounded-xl shadow-sm border border-stone-200 overflow-hidden">
+                <div class="bg-ayurGreen-600 text-white px-4 py-3 font-semibold text-sm flex justify-between items-center">
+                    <span>📚 Categories (वर्गीकरण)</span>
+                    <span class="text-xs bg-ayurGreen-800 text-white py-0.5 px-2 rounded-full font-normal" id="categoryCount">10 Topics</span>
+                </div>
+                <div class="p-2 space-y-1" id="categoryButtonsContainer">
+                    <!-- Dynamic categories injected by JS -->
+                </div>
+            </div>
+
+            <!-- Bhasma Color Cheatsheet - highly tested in oral exams! -->
+            <div class="bg-white rounded-xl shadow-sm border border-stone-200 p-4">
+                <h3 class="font-semibold text-sm text-ayurGreen-800 mb-2 border-b border-stone-100 pb-1.5 flex items-center gap-1.5">
+                    🎨 Bhasma Varna Cheatsheet
+                </h3>
+                <p class="text-xs text-stone-500 mb-3">Learn colors for quick viva identification.</p>
+                <div class="space-y-2 text-xs">
+                    <div class="flex justify-between items-center p-1.5 rounded bg-amber-50">
+                        <span class="font-medium">Swarna Bhasma (Gold)</span>
+                        <span class="text-amber-800 font-semibold">Champaka Varna (Reddish Gold)</span>
+                    </div>
+                    <div class="flex justify-between items-center p-1.5 rounded bg-zinc-50">
+                        <span class="font-medium">Rajata Bhasma (Silver)</span>
+                        <span class="text-zinc-600 font-semibold">Krishna (Blackish / Dark)</span>
+                    </div>
+                    <div class="flex justify-between items-center p-1.5 rounded bg-orange-50">
+                        <span class="font-medium">Tamra Bhasma (Copper)</span>
+                        <span class="text-amber-700 font-semibold">Mayura-Kantha (Blackish Green)</span>
+                    </div>
+                    <div class="flex justify-between items-center p-1.5 rounded bg-slate-100">
+                        <span class="font-medium">Loha Bhasma (Iron)</span>
+                        <span class="text-red-900 font-semibold">Prakat Pakva (Dark Red/Purple)</span>
+                    </div>
+                    <div class="flex justify-between items-center p-1.5 rounded bg-stone-50">
+                        <span class="font-medium">Abhraka Bhasma (Mica)</span>
+                        <span class="text-red-800 font-semibold">Ishtika-Varna (Brick Red)</span>
+                    </div>
+                    <div class="flex justify-between items-center p-1.5 rounded bg-neutral-100">
+                        <span class="font-medium">Yashada Bhasma (Zinc)</span>
+                        <span class="text-neutral-500 font-semibold">Shveta (Pure White)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Interactive Study Planner -->
+            <div class="bg-white rounded-xl shadow-sm border border-stone-200 p-4">
+                <h3 class="font-semibold text-sm text-ayurGreen-800 mb-2 border-b border-stone-100 pb-1.5">
+                    ✅ My Syllabus Progress
+                </h3>
+                <div class="space-y-2 text-xs" id="progressChecklist">
+                    <label class="flex items-center gap-2 cursor-pointer py-1">
+                        <input type="checkbox" class="rounded text-ayurGreen-600 focus:ring-ayurGreen-600" onchange="saveProgress('p1', this.checked)" id="chk-p1">
+                        <span>Parada Ashtasamskara (पारद अष्टसंस्कार)</span>
+                    </label>
+                    <label class="flex items-center gap-2 cursor-pointer py-1">
+                        <input type="checkbox" class="rounded text-ayurGreen-600 focus:ring-ayurGreen-600" onchange="saveProgress('p2', this.checked)" id="chk-p2">
+                        <span>Maharasa, Uparasa, Sadharanarasa</span>
+                    </label>
+                    <label class="flex items-center gap-2 cursor-pointer py-1">
+                        <input type="checkbox" class="rounded text-ayurGreen-600 focus:ring-ayurGreen-600" onchange="saveProgress('p3', this.checked)" id="chk-p3">
+                        <span>Panchavidha Kashaya Kalpana</span>
+                    </label>
+                    <label class="flex items-center gap-2 cursor-pointer py-1">
+                        <input type="checkbox" class="rounded text-ayurGreen-600 focus:ring-ayurGreen-600" onchange="saveProgress('p4', this.checked)" id="chk-p4">
+                        <span>Asava, Arishta & Sneha Kalpana</span>
+                    </label>
+                    <label class="flex items-center gap-2 cursor-pointer py-1">
+                        <input type="checkbox" class="rounded text-ayurGreen-600 focus:ring-ayurGreen-600" onchange="saveProgress('p5', this.checked)" id="chk-p5">
+                        <span>Kupipakva, Parpati & Pottali</span>
+                    </label>
+                </div>
+                <div class="mt-3 pt-3 border-t border-stone-100 text-[11px] text-stone-500 flex justify-between items-center">
+                    <span>Completed Modules:</span>
+                    <span id="progressStats" class="font-bold text-ayurGreen-600">0/5</span>
+                </div>
+            </div>
+
+        </aside>
+
+        <!-- CENTER & RIGHT CONTENT CONTAINER (TOPIC LINK CLASSIFICATIONS & DETAIL DISPLAY) -->
+        <section class="w-full lg:w-3/4 flex flex-col gap-6">
+            
+            <!-- Quick Alert / Notice -->
+            <div class="bg-amber-50 border-l-4 border-ayurGold-500 p-4 rounded-r-lg shadow-sm">
+                <div class="flex items-start">
+                    <span class="text-xl mr-2">💡</span>
+                    <div>
+                        <h4 class="text-xs font-bold text-ayurGold-800 uppercase tracking-wider">How to use this system:</h4>
+                        <p class="text-xs text-stone-700 mt-1">
+                            Click any item or use the classification links below to unlock details like chemical formulas, precise <strong>Shodhana</strong> procedures, <strong>Marana</strong> parameters, English equivalents, classical references, and major formulations. All entries feature Hinglish breakdowns for quick reading.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SEARCH SUMMARY (Shown only when searching) -->
+            <div id="searchSummary" class="hidden bg-stone-100 border border-stone-300 px-4 py-2 rounded text-xs text-stone-600 flex justify-between items-center">
+                <span>Active Search Results: <strong id="searchMatchCount">0</strong> items matched</span>
+                <button onclick="clearSearch()" class="text-red-600 hover:underline font-semibold">Clear Search</button>
+            </div>
+
+            <!-- THE HEART: CLASSIFIED LINKS & CARDS -->
+            <div class="space-y-8" id="topicsContainer">
+                <!-- Programmatically rendered sections with cards. -->
+            </div>
+
+            <!-- REVISION FLASHCARDS & INTERACTIVE PRACTICE UNIT -->
+            <div class="bg-gradient-to-br from-white to-stone-50 rounded-2xl shadow border border-stone-200 p-6">
+                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 mb-4 border-b border-stone-200 pb-4">
+                    <div>
+                        <h3 class="text-lg font-bold text-ayurGreen-800">🧠 Quick RSBK Revision Board</h3>
+                        <p class="text-xs text-stone-500">Test your concepts with instant visual cards & practice questions.</p>
+                    </div>
+                    <div class="flex gap-2">
+                        <button onclick="switchQuickView('flashcards')" id="btnFlashcard" class="bg-ayurGreen-600 hover:bg-ayurGreen-800 text-white text-xs font-semibold px-3 py-1.5 rounded transition">Flashcards</button>
+                        <button onclick="switchQuickView('quiz')" id="btnQuiz" class="bg-stone-200 hover:bg-stone-300 text-stone-800 text-xs font-semibold px-3 py-1.5 rounded transition">Mini-Quiz</button>
+                    </div>
+                </div>
+
+                <!-- Flashcard Panel -->
+                <div id="flashcardPanel" class="space-y-4">
+                    <div class="bg-stone-900 text-white rounded-xl p-6 relative min-h-[160px] flex flex-col justify-between overflow-hidden shadow-inner">
+                        <div class="absolute -right-10 -bottom-10 text-stone-800 text-9xl select-none pointer-events-none font-bold">RAS</div>
+                        <div>
+                            <span class="text-xs text-ayurGold-500 font-bold tracking-widest uppercase" id="cardTopicCategory">MAHARASA</span>
+                            <h4 class="text-lg sm:text-xl font-bold mt-2" id="cardQuestion">Loading cards...</h4>
+                        </div>
+                        <div class="mt-4 pt-4 border-t border-stone-800 flex justify-between items-center">
+                            <button onclick="toggleCardAnswer()" class="bg-ayurGold-500 text-stone-950 font-bold text-xs px-3 py-1.5 rounded hover:bg-ayurGold-400 transition">Show/Hide Answer</button>
+                            <span class="text-xs text-stone-400">Card <span id="currentCardIndex">1</span> of <span id="totalCardsCount">5</span></span>
+                        </div>
+                    </div>
+                    <div id="cardAnswerBox" class="hidden p-4 bg-emerald-50 border-l-4 border-emerald-600 rounded text-xs text-emerald-950 transition-all">
+                        <strong class="block mb-1">Answer (उत्तर):</strong>
+                        <p id="cardAnswer">Answer content goes here.</p>
+                    </div>
+                    <div class="flex justify-end gap-2">
+                        <button onclick="prevFlashcard()" class="bg-stone-200 text-stone-800 hover:bg-stone-300 text-xs px-3 py-1.5 rounded">Previous</button>
+                        <button onclick="nextFlashcard()" class="bg-ayurGreen-600 text-white hover:bg-ayurGreen-800 text-xs px-3 py-1.5 rounded font-medium">Next Card ➔</button>
+                    </div>
+                </div>
+
+                <!-- Quiz Panel (Hidden by default) -->
+                <div id="quizPanel" class="hidden space-y-4">
+                    <div class="bg-stone-50 border border-stone-200 rounded-xl p-5 shadow-sm">
+                        <div class="flex justify-between items-center text-xs text-stone-500 mb-2">
+                            <span>Topic: Bhaishajya Kalpana & Yantras</span>
+                            <span>Score: <strong id="quizScore">0</strong>/5</span>
+                        </div>
+                        <h4 class="font-bold text-sm sm:text-base mb-4 text-stone-800" id="quizQuestion">Loading quiz...</h4>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2" id="quizOptions">
+                            <!-- Dynamic choices -->
+                        </div>
+                        <div id="quizFeedback" class="hidden mt-4 p-3 rounded text-xs font-semibold">
+                            Feedback message
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <button onclick="resetQuiz()" class="text-xs text-stone-500 hover:underline">Reset Quiz</button>
+                        <button onclick="nextQuizQuestion()" class="bg-ayurGreen-600 text-white hover:bg-ayurGreen-800 text-xs px-4 py-1.5 rounded font-medium" id="quizNextBtn">Next Question</button>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- FLOATING TOPIC DETAILS SLIDE-OVER DRAWER (MODAL) -->
+    <div id="detailDrawer" class="fixed inset-0 bg-black/60 z-50 backdrop-blur-sm hidden flex justify-end transition-opacity duration-300">
+        <!-- Close overlay trigger -->
+        <div class="flex-grow h-full" onclick="closeDrawer()"></div>
+        
+        <div class="w-full max-w-2xl bg-white h-full shadow-2xl flex flex-col relative animate-slide-in">
+            <!-- Header bar -->
+            <div class="bg-ayurGreen-950 text-white p-4 flex justify-between items-center border-b-4 border-ayurGold-500">
+                <div>
+                    <span class="text-xs uppercase font-extrabold text-ayurGold-500 tracking-widest" id="drawerCategory">Maharasa</span>
+                    <h3 class="text-xl font-bold text-white ayur-title" id="drawerTitle">Abhraka (अबरख)</h3>
+                </div>
+                <button onclick="closeDrawer()" class="text-white hover:text-ayurGold-500 text-2xl font-bold bg-white/10 w-8 h-8 rounded-full flex items-center justify-center focus:outline-none">
+                    &times;
+                </button>
+            </div>
+
+            <!-- Scrollable Content -->
+            <div class="flex-grow p-6 overflow-y-auto space-y-6 text-stone-800">
+                <!-- Synonyms and formulas -->
+                <div class="grid grid-cols-2 gap-4 bg-stone-50 p-4 rounded-xl border border-stone-200">
+                    <div>
+                        <span class="text-xs text-stone-500 block font-semibold uppercase">English/Chemical Name</span>
+                        <p class="text-sm font-bold text-stone-800" id="drawerEngName">Biotite (Mica) / Silica Oxide</p>
+                    </div>
+                    <div>
+                        <span class="text-xs text-stone-500 block font-semibold uppercase">Sanskrit/Main Synonyms</span>
+                        <p class="text-sm font-bold text-stone-800" id="drawerSynonyms">गगन, व्योम, मेघ, वज्र</p>
+                    </div>
+                </div>
+
+                <!-- Shloka Section -->
+                <div class="bg-amber-50/50 border-l-4 border-ayurGold-500 p-4 rounded-r-lg">
+                    <span class="text-xs text-ayurGold-800 font-bold block mb-1">📖 Classical Reference / Shloka</span>
+                    <p class="text-sm italic font-serif text-stone-900 leading-relaxed" id="drawerShloka">
+                        "Loading Sanskrit Shloka..."
+                    </p>
+                </div>
+
+                <!-- Shodhana Process -->
+                <div>
+                    <h4 class="text-sm font-bold text-ayurGreen-800 border-b border-stone-100 pb-1 flex items-center gap-2">
+                        🧪 Shodhana (शोधन प्रक्रिया - Purification)
+                    </h4>
+                    <p class="text-xs sm:text-sm mt-2 text-stone-700 leading-relaxed" id="drawerShodhana">
+                        Abhraka is heated red hot and quenched in Kanji, Triphala Kwatha, or Cow's urine (Gomutra) 7 times. This process breaks down the mineral structure making it ready for intermediate operations like Dhanyabhraka Nirmana.
+                    </p>
+                </div>
+
+                <!-- Dhanyabhraka / Special step (if any) -->
+                <div id="drawerSpecialStepBox" class="hidden">
+                    <h4 class="text-sm font-bold text-yellow-800 border-b border-stone-100 pb-1 flex items-center gap-2">
+                        ⚙️ Special Intermediate Step (विशेष प्रक्रिया)
+                    </h4>
+                    <p class="text-xs sm:text
